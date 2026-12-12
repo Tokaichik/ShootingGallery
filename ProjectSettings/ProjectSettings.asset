@@ -923,13 +923,13 @@ PlayerSettings:
   qnxGraphicConfPath: 
   apiCompatibilityLevel: 6
   captureStartupLogs: {}
-  activeInputHandler: 1
+  activeInputHandler: 2
   windowsGamepadBackendHint: 0
   cloudProjectId: 08bd4677-c3b7-4e47-9a4b-172a2a574983
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
   projectName: ShootingGallery
-  organizationId: 
+  organizationId: nesterenokaf
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
