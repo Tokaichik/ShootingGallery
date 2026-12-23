@@ -4573,7 +4573,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AmmoView
   _ammoIconPrefab: {fileID: 230305324418707193, guid: f6f5dc5f742ad4d478a3498e70bc72fb, type: 3}
-  _container: {fileID: 0}
+  _container: {fileID: 1301287172}
 --- !u!114 &1301287171
 MonoBehaviour:
   m_ObjectHideFlags: 0
